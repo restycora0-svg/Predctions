@@ -1,1 +1,1 @@
-# Predctions
+# PREDICTIONS
